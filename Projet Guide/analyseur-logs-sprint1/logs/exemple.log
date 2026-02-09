@@ -1,0 +1,18 @@
+2025-01-11 10:00:00 INFO Démarrage de l'application
+2025-01-11 10:00:05 INFO Initialisation des modules
+2025-01-11 10:00:10 INFO Connexion à la base de données
+2025-01-11 10:01:23 ERROR Connexion échouée au serveur distant
+2025-01-11 10:01:25 WARNING Tentative de reconnexion 1
+2025-01-11 10:01:30 INFO Reconnexion réussie
+2025-01-11 10:02:00 INFO Chargement des données utilisateurs
+2025-01-11 10:02:15 WARNING Temps de réponse élevé
+2025-01-11 10:03:00 INFO Traitement des fichiers
+2025-01-11 10:03:45 ERROR Fichier corrompu détecté
+2025-01-11 10:04:00 INFO Nettoyage des fichiers temporaires
+2025-01-11 10:05:00 INFO Arrêt normal de l'application
+2025-01-11 10:06:00 ERROR Erreur critique 1
+2025-01-11 10:07:00 ERROR Erreur critique 2
+2025-01-11 10:08:00 ERROR Erreur critique 3
+2025-01-11 10:09:00 ERROR Erreur critique 4
+2025-01-11 10:10:00 ERROR Erreur critique 5
+2025-01-11 10:11:00 ERROR Erreur critique 6

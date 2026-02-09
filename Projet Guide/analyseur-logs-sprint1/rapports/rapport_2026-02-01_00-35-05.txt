@@ -1,0 +1,18 @@
+╔═══════════════════════════════════════╗
+║     RAPPORT D'ANALYSE DE LOGS         ║
+╚═══════════════════════════════════════╝
+
+Date du rapport : 2026-02-01 00:35:05.199184
+Fichiers analysés : logs/exemple.log
+Nombre total de lignes : 18
+
+--- Répartition par niveau ---
+INFO     :   8 ( 44.4%)
+ERROR    :   8 ( 44.4%)
+WARNING  :   2 ( 11.1%)
+
+--- Erreurs par heure ---
+2025-01-11 10h : 8 erreur(s)
+
+--- Détection d'anomalies ---
+⚠️  PIC D'ERREURS DÉTECTÉ sur : 2025-01-11 10h
